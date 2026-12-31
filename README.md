@@ -460,7 +460,7 @@ Our development roadmap is focused on building a reliable and production-ready U
 
 ### Phase 2 – Core Components
 
-- [ ] Button.
+- [x] Button.
 - [ ] Input.
 - [ ] Textarea.
 - [ ] Label.
