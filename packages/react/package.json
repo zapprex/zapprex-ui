@@ -42,7 +42,8 @@
   },
   "files": [
     "dist",
-    "src/styles"
+    "src/styles",
+    "README.md"
   ],
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts --clean",
