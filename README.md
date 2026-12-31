@@ -463,26 +463,26 @@ Our development roadmap is focused on building a reliable and production-ready U
 - [x] Button.
 - [x] Input.
 - [x] Textarea.
-- [ ] Label.
-- [ ] Badge.
+- [x] Label.
+- [x] Badge.
 - [ ] Avatar.
-- [ ] Card.
-- [ ] Separator.
-- [ ] Skeleton.
-- [ ] Progress.
+- [x] Card.
+- [x] Separator.
+- [x] Skeleton.
+- [x] Progress.
 
 ### Phase 3 – Advanced Components
 
-- [ ] Dialog.
-- [ ] Dropdown Menu.
-- [ ] Tooltip.
-- [ ] Tabs.
-- [ ] Accordion.
-- [ ] Select.
-- [ ] Checkbox.
-- [ ] Switch.
-- [ ] Toast.
-- [ ] Data Table.
+- [x] Dialog.
+- [x] Dropdown Menu.
+- [x] Tooltip.
+- [x] Tabs.
+- [x] Accordion.
+- [x] Select.
+- [x] Checkbox.
+- [x] Switch.
+- [x] Toast.
+- [x] Data Table.
 
 ### Phase 4 – Developer Experience
 
