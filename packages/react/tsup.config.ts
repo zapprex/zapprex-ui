@@ -6,5 +6,7 @@ export default defineConfig({
   dts: true,
   sourcemap: true,
   clean: true,
+  treeshake: true,
+  splitting: true,
   external: ["react", "react-dom"],
 });

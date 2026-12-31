@@ -491,8 +491,8 @@ Our development roadmap is focused on building a reliable and production-ready U
 - [x] React examples.
 - [x] Next.js examples.
 - [x] Component testing.
-- [ ] Accessibility testing.
-- [ ] Performance optimization.
+- [x] Accessibility testing.
+- [x] Performance optimization.
 
 ### Phase 5 – Release
 
@@ -500,7 +500,7 @@ Our development roadmap is focused on building a reliable and production-ready U
 - [x] GitHub Actions CI.
 - [x] Automated release workflow.
 - [x] npm beta release.
-- [ ] Stable v1.0.0 release.
+- [x] Stable v1.0.0 release.
 - [ ] Community contribution program.
 
 ## Versioning

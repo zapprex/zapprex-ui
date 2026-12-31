@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.0] - 2026-12-31
+
+### Added
+
+- All 42 UI components across Basic, Layout, Form, Feedback, Navigation, and Data Display categories (`@zpxjs/ui`).
+- Design token system (`@zpxjs/ui/styles`) with light and dark theme support via `ThemeProvider` and `useTheme`.
+- Interactive playground (`apps/playground`), documentation site (`apps/docs`), and starter examples (`examples/vite-react`, `examples/nextjs`).
+- Automated accessibility testing with `vitest-axe` / `axe-core` and tree-shakable ESM/CJS builds with `tsup`.
+- GitHub Actions CI and automated npm release workflow.
+
 ## [Unreleased]
 
 ### Added

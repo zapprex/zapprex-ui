@@ -41,11 +41,11 @@ export const Alert = React.forwardRef<HTMLDivElement, AlertProps>(
 Alert.displayName = "Alert";
 
 export interface AlertTitleProps
-  extends React.HTMLAttributes<HTMLHeadingElement> {}
+  extends React.HTMLAttributes<HTMLDivElement> {}
 
-export const AlertTitle = React.forwardRef<HTMLHeadingElement, AlertTitleProps>(
+export const AlertTitle = React.forwardRef<HTMLDivElement, AlertTitleProps>(
   ({ className, ...props }, ref) => (
-    <h5
+    <div
       ref={ref}
       className={cn("mb-1 font-semibold leading-none tracking-tight", className)}
       {...props}

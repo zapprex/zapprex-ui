@@ -1,7 +1,7 @@
 {
   "name": "zapprex-ui",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "A modern, accessible, and customizable React UI component library built for developers.",
   "license": "MIT",
   "packageManager": "pnpm@9.15.0",
