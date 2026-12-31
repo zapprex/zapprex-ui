@@ -9,7 +9,7 @@ Build beautiful web applications faster with reusable components, consistent des
   <img src="https://img.shields.io/badge/TypeScript-5.7%2B-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-3.4%2B-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" />
-  <img src="https://img.shields.io/badge/npm-@zapprex%2Fui-CB3837?logo=npm" alt="npm package" />
+  <img src="https://img.shields.io/badge/npm-@zpxjs%2Fui-CB3837?logo=npm" alt="npm package" />
 </p>
 
 <p align="center">
@@ -58,25 +58,25 @@ Our goal is to build a developer-friendly component ecosystem that prioritizes:
 Install Zapprex UI using npm:
 
 ```bash
-npm install @zapprex/ui
+npm install @zpxjs/ui
 ```
 
 Using pnpm:
 
 ```bash
-pnpm add @zapprex/ui
+pnpm add @zpxjs/ui
 ```
 
 Using Yarn:
 
 ```bash
-yarn add @zapprex/ui
+yarn add @zpxjs/ui
 ```
 
 Using Bun:
 
 ```bash
-bun add @zapprex/ui
+bun add @zpxjs/ui
 ```
 
 > Note: The package installation and public npm release will be available once the initial package has been published.
@@ -88,7 +88,7 @@ Import the components you need into your React application.
 Example:
 
 ```tsx
-import { Button } from "@zapprex/ui";
+import { Button } from "@zpxjs/ui";
 
 export default function App() {
   return (
@@ -106,7 +106,7 @@ export default function App() {
 ### Using components with TypeScript
 
 ```tsx
-import { Button } from "@zapprex/ui";
+import { Button } from "@zpxjs/ui";
 
 function Example() {
   return (

@@ -14,7 +14,7 @@ importers:
 
   apps/docs:
     dependencies:
-      '@zapprex/ui':
+      '@zpxjs/ui':
         specifier: workspace:*
         version: link:../../packages/react
       react:
@@ -51,7 +51,7 @@ importers:
 
   apps/playground:
     dependencies:
-      '@zapprex/ui':
+      '@zpxjs/ui':
         specifier: workspace:*
         version: link:../../packages/react
       react:
@@ -88,7 +88,7 @@ importers:
 
   examples/nextjs:
     dependencies:
-      '@zapprex/ui':
+      '@zpxjs/ui':
         specifier: workspace:*
         version: link:../../packages/react
       next:
@@ -125,7 +125,7 @@ importers:
 
   examples/vite-react:
     dependencies:
-      '@zapprex/ui':
+      '@zpxjs/ui':
         specifier: workspace:*
         version: link:../../packages/react
       react:

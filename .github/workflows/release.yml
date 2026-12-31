@@ -35,14 +35,14 @@ jobs:
       - name: Test
         run: pnpm test
 
-      - name: Publish @zapprex/ui to npm
+      - name: Publish @zpxjs/ui to npm
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
           if [[ "${GITHUB_REF_NAME}" == *"-beta"* || "${GITHUB_REF_NAME}" == *"-alpha"* ]]; then
-            pnpm --filter @zapprex/ui publish --no-git-checks --tag beta
+            pnpm --filter @zpxjs/ui publish --no-git-checks --tag beta
           else
-            pnpm --filter @zapprex/ui publish --no-git-checks
+            pnpm --filter @zpxjs/ui publish --no-git-checks
           fi
 
       - name: Create GitHub Release

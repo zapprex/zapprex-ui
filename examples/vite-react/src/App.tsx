@@ -13,7 +13,7 @@ import {
   Label,
   Stack,
   ThemeProvider,
-} from "@zapprex/ui";
+} from "@zpxjs/ui";
 
 export default function App() {
   const [name, setName] = useState("");

@@ -25,7 +25,7 @@ import {
   TabsTrigger,
   ThemeProvider,
   useTheme,
-} from "@zapprex/ui";
+} from "@zpxjs/ui";
 
 type SectionId =
   | "getting-started"
@@ -91,16 +91,16 @@ function DocsShell() {
               <CardHeader>
                 <CardTitle>Installation</CardTitle>
                 <CardDescription>
-                  Install @zapprex/ui and import the theme stylesheet.
+                  Install @zpxjs/ui and import the theme stylesheet.
                 </CardDescription>
               </CardHeader>
               <CardContent>
                 <Stack gap="sm">
                   <pre className="overflow-x-auto rounded bg-muted p-4 text-xs">
-                    {`pnpm add @zapprex/ui`}
+                    {`pnpm add @zpxjs/ui`}
                   </pre>
                   <pre className="overflow-x-auto rounded bg-muted p-4 text-xs">
-                    {`import { Button, ThemeProvider } from "@zapprex/ui";\nimport "@zapprex/ui/styles";`}
+                    {`import { Button, ThemeProvider } from "@zpxjs/ui";\nimport "@zpxjs/ui/styles";`}
                   </pre>
                 </Stack>
               </CardContent>

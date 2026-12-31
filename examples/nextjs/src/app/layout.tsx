@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Zapprex UI + Next.js Example",
-  description: "Next.js App Router starter using @zapprex/ui",
+  description: "Next.js App Router starter using @zpxjs/ui",
 };
 
 export default function RootLayout({

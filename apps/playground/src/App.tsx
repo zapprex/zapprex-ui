@@ -89,7 +89,7 @@ import {
   Tooltip,
   useTheme,
   useToast,
-} from "@zapprex/ui";
+} from "@zpxjs/ui";
 
 function PlaygroundContent() {
   const { resolvedMode, setMode } = useTheme();
@@ -322,7 +322,7 @@ function PlaygroundContent() {
           <Alert variant="info">
             <AlertTitle>Heads up</AlertTitle>
             <AlertDescription>
-              All feedback components are now available in @zapprex/ui.
+              All feedback components are now available in @zpxjs/ui.
             </AlertDescription>
           </Alert>
 

@@ -15,7 +15,7 @@ import {
   Label,
   Stack,
   ThemeProvider,
-} from "@zapprex/ui";
+} from "@zpxjs/ui";
 
 export default function HomePage() {
   const [email, setEmail] = useState("");
@@ -31,7 +31,7 @@ export default function HomePage() {
                 <Badge>App Router</Badge>
               </Stack>
               <CardDescription>
-                Starter integration with Next.js and @zapprex/ui.
+                Starter integration with Next.js and @zpxjs/ui.
               </CardDescription>
             </CardHeader>
             <CardContent>

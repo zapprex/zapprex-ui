@@ -21,6 +21,6 @@ A clear and concise description of what you expected to happen.
 
 ## Environment
 
-- `@zapprex/ui` version:
+- `@zpxjs/ui` version:
 - React version:
 - Browser / OS:
