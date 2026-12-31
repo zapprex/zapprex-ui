@@ -465,7 +465,7 @@ Our development roadmap is focused on building a reliable and production-ready U
 - [x] Textarea.
 - [x] Label.
 - [x] Badge.
-- [ ] Avatar.
+- [x] Avatar.
 - [x] Card.
 - [x] Separator.
 - [x] Skeleton.
@@ -486,19 +486,19 @@ Our development roadmap is focused on building a reliable and production-ready U
 
 ### Phase 4 – Developer Experience
 
-- [ ] Documentation website.
-- [ ] Interactive playground.
-- [ ] React examples.
-- [ ] Next.js examples.
-- [ ] Component testing.
+- [x] Documentation website.
+- [x] Interactive playground.
+- [x] React examples.
+- [x] Next.js examples.
+- [x] Component testing.
 - [ ] Accessibility testing.
 - [ ] Performance optimization.
 
 ### Phase 5 – Release
 
-- [ ] npm package configuration.
-- [ ] GitHub Actions CI.
-- [ ] Automated release workflow.
+- [x] npm package configuration.
+- [x] GitHub Actions CI.
+- [x] Automated release workflow.
 - [ ] npm beta release.
 - [ ] Stable v1.0.0 release.
 - [ ] Community contribution program.

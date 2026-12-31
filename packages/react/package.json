@@ -3,6 +3,31 @@
   "version": "0.1.0",
   "description": "A modern, accessible, and customizable React UI component library built for developers.",
   "license": "MIT",
+  "author": "Zapprex Technologies",
+  "homepage": "https://zapprex.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zapprex/zapprex-ui.git",
+    "directory": "packages/react"
+  },
+  "bugs": {
+    "url": "https://github.com/zapprex/zapprex-ui/issues"
+  },
+  "keywords": [
+    "react",
+    "ui",
+    "components",
+    "tailwindcss",
+    "typescript",
+    "design-system",
+    "zapprex"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -16,7 +41,8 @@
     "./styles": "./src/styles/index.css"
   },
   "files": [
-    "dist"
+    "dist",
+    "src/styles"
   ],
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts --clean",

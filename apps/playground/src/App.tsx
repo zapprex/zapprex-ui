@@ -17,6 +17,7 @@ import {
   AlertDialogTrigger,
   AlertTitle,
   AspectRatio,
+  Avatar,
   Badge,
   Breadcrumb,
   BreadcrumbItem,
@@ -179,8 +180,11 @@ function PlaygroundContent() {
         </section>
 
         <section className="space-y-4">
-          <h2 className="text-lg font-semibold">Badges</h2>
-          <div className="flex flex-wrap items-center gap-2">
+          <h2 className="text-lg font-semibold">Badges &amp; Avatars</h2>
+          <div className="flex flex-wrap items-center gap-3">
+            <Avatar size="sm" fallback="SM" />
+            <Avatar size="md" fallback="ZP" />
+            <Avatar size="lg" fallback="UI" />
             <Badge>Default</Badge>
             <Badge variant="secondary">Secondary</Badge>
             <Badge variant="outline">Outline</Badge>

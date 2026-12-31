@@ -234,6 +234,11 @@ export {
   ChartContainer,
   type ChartContainerProps,
 } from "./components/chart-container";
+export {
+  Avatar,
+  type AvatarProps,
+  type AvatarSize,
+} from "./components/avatar";
 export { cn } from "./utils/cn";
 export {
   ThemeProvider,
