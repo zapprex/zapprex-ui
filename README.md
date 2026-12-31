@@ -462,7 +462,7 @@ Our development roadmap is focused on building a reliable and production-ready U
 
 - [x] Button.
 - [x] Input.
-- [ ] Textarea.
+- [x] Textarea.
 - [ ] Label.
 - [ ] Badge.
 - [ ] Avatar.

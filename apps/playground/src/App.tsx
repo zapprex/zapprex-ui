@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Button, Input, ThemeProvider, useTheme } from "@zapprex/ui";
+import { Button, Input, Textarea, ThemeProvider, useTheme } from "@zapprex/ui";
 
 function PlaygroundContent() {
   const { resolvedMode, setMode } = useTheme();
@@ -67,6 +67,16 @@ function PlaygroundContent() {
             <Input size="lg" placeholder="Large input" />
             <Input error placeholder="Error state input" />
             <Input disabled placeholder="Disabled input" />
+          </div>
+        </section>
+
+        <section className="space-y-4">
+          <h2 className="text-lg font-semibold">Textarea</h2>
+          <div className="grid max-w-md gap-3">
+            <Textarea size="sm" placeholder="Small textarea" />
+            <Textarea placeholder="Default medium textarea" />
+            <Textarea error placeholder="Error state textarea" />
+            <Textarea disabled placeholder="Disabled textarea" />
           </div>
         </section>
       </div>

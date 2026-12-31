@@ -9,6 +9,11 @@ export {
   type InputProps,
   type InputSize,
 } from "./components/input";
+export {
+  Textarea,
+  type TextareaProps,
+  type TextareaSize,
+} from "./components/textarea";
 export { cn } from "./utils/cn";
 export {
   ThemeProvider,
