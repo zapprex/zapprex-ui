@@ -4,6 +4,11 @@ export {
   type ButtonVariant,
   type ButtonSize,
 } from "./components/button";
+export {
+  Input,
+  type InputProps,
+  type InputSize,
+} from "./components/input";
 export { cn } from "./utils/cn";
 export {
   ThemeProvider,

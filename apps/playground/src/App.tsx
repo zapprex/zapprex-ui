@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Button, ThemeProvider, useTheme } from "@zapprex/ui";
+import { Button, Input, ThemeProvider, useTheme } from "@zapprex/ui";
 
 function PlaygroundContent() {
   const { resolvedMode, setMode } = useTheme();
@@ -56,6 +56,17 @@ function PlaygroundContent() {
               {loading ? "Saving..." : "Click to Load"}
             </Button>
             <Button disabled>Disabled</Button>
+          </div>
+        </section>
+
+        <section className="space-y-4">
+          <h2 className="text-lg font-semibold">Inputs</h2>
+          <div className="grid max-w-md gap-3">
+            <Input size="sm" placeholder="Small input" />
+            <Input placeholder="Default medium input" />
+            <Input size="lg" placeholder="Large input" />
+            <Input error placeholder="Error state input" />
+            <Input disabled placeholder="Disabled input" />
           </div>
         </section>
       </div>

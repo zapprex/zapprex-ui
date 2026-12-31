@@ -461,7 +461,7 @@ Our development roadmap is focused on building a reliable and production-ready U
 ### Phase 2 – Core Components
 
 - [x] Button.
-- [ ] Input.
+- [x] Input.
 - [ ] Textarea.
 - [ ] Label.
 - [ ] Badge.
