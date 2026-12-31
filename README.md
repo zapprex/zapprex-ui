@@ -6,8 +6,8 @@ Build beautiful web applications faster with reusable components, consistent des
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-18%2B-61DAFB?logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-Ready-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-Ready-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/TypeScript-5.7%2B-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3.4%2B-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" />
   <img src="https://img.shields.io/badge/npm-@zapprex%2Fui-CB3837?logo=npm" alt="npm package" />
 </p>
@@ -254,20 +254,21 @@ The final theme API will be documented with the first stable release.
 
 ## Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| React | UI component framework |
-| TypeScript | Type safety |
-| Tailwind CSS | Utility-first styling |
-| Radix UI | Accessible UI primitives where appropriate |
-| Lucide React | Icon library |
-| Vite | Documentation and playground development |
-| tsup | Package bundling |
-| Vitest | Unit testing |
-| React Testing Library | Component testing |
-| pnpm | Package management |
-| GitHub Actions | CI/CD automation |
-| npm | Package distribution |
+| Technology | Version | Purpose |
+|---|---|---|
+| React | `>=18` (dev `^19.0.0`) | UI component framework |
+| TypeScript | `^5.7.2` | Type safety |
+| Tailwind CSS | `^3.4.17` | Utility-first styling |
+| Radix UI | Planned | Accessible UI primitives where appropriate |
+| Lucide React | `^0.468.0` | Icon library |
+| Vite | Planned | Documentation and playground development |
+| tsup | `^8.3.5` | Package bundling |
+| Vitest | `^2.1.8` | Unit testing |
+| React Testing Library | `^16.1.0` | Component testing |
+| pnpm | `9.15.0` | Package management |
+| Node.js | `>=20` | JavaScript runtime |
+| GitHub Actions | `v4` | CI/CD automation |
+| npm | — | Package distribution |
 
 ## Browser Support
 
