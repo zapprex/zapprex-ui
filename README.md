@@ -499,7 +499,7 @@ Our development roadmap is focused on building a reliable and production-ready U
 - [x] npm package configuration.
 - [x] GitHub Actions CI.
 - [x] Automated release workflow.
-- [ ] npm beta release.
+- [x] npm beta release.
 - [ ] Stable v1.0.0 release.
 - [ ] Community contribution program.
 
